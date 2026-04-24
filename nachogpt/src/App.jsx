@@ -4,7 +4,7 @@ import Sidebar from "./components/Sidebar";
 import Chat from "./components/Chat";
 import InputBox from "./components/InputBox";
 import { getResponse } from "./utils/getResponse";
-import "./app.css";
+import "./App.css";
 
 export default function App() {
   const [messages, setMessages] = useState([
